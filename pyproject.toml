@@ -1,0 +1,14 @@
+[project]
+name = "avaliacao-nutricional-e-fisica"
+version = "1.0.0"
+description = "Aplicativo de Avaliação Nutricional e Física"
+requires-python = ">=3.10"
+dependencies = [
+    "flet",
+    "python-dotenv"
+]
+
+[tool.flet]
+org = "com.avaliacaonutricional"
+product = "Avaliação Nutricional e Física"
+company = "Avaliação Nutricional e Física"
